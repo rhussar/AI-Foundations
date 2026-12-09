@@ -6,7 +6,7 @@ Course projects on pulling data from documents, reconciling financial records, a
 
 ## Get started
 
-**[Download the sample reports](https://github.com/rhussar/AI-Foundations/archive/refs/heads/main.zip)**
+[![Download sample reports](docs/media/get-started.svg)](https://github.com/rhussar/AI-Foundations/archive/refs/heads/main.zip)
 
 Unzip the download and open `HW 1/output/income_statement.html` for the financial report or `HW 2/dashboard.html` for the sales dashboard. Both open directly in a browser.
 
@@ -33,8 +33,13 @@ Open [localhost:8050](http://127.0.0.1:8050). To regenerate the lease data from 
 
 ## Use a coding agent
 
+<details>
+<summary><strong>Show the setup prompt</strong></summary>
+
 ```text
 Clone https://github.com/rhussar/AI-Foundations and start the Lecture 2 lease dashboard with the bundled lease_data.json.
 Use a local virtual environment, give me the dashboard URL, and show me where the income and lease ledger are.
 Keep the bundled data for this first run.
 ```
+
+</details>
