@@ -1,14 +1,22 @@
 # AI Foundations
 
-Course projects on document extraction, financial reconciliation, and AI-assisted sales workflows.
+Course projects on pulling data from documents, reconciling financial records, and building AI-assisted sales workflows.
+
+![The lease dashboard showing monthly income, annual rent, leased area, and a portfolio map.](docs/media/lease-dashboard.webp)
 
 ## Get started
 
-### Try it
+**[Download the sample reports](https://github.com/rhussar/AI-Foundations/archive/refs/heads/main.zip)**
 
-Download the repository with **Code → Download ZIP** and extract it. Open `HW 1/output/income_statement.html` to view the finished financial report, or `HW 2/dashboard.html` to explore the sales workflow. The HTML reports open directly in a browser.
+Unzip the download and open `HW 1/output/income_statement.html` for the financial report or `HW 2/dashboard.html` for the sales dashboard. Both open directly in a browser.
 
-### Run locally
+## What’s inside
+
+- **Financial reconciliation.** Combine bank, card, and receipt data into an income statement.
+- **Sales research.** Explore the dashboard and sample outreach in the sales workflow.
+- **Lease portfolio.** Map properties and review contracted rent with the [Lease dashboard](Lecture%202/README.md) shown above.
+
+## Run locally
 
 Start with the **Lease portfolio dashboard**. You’ll need **Python 3**. The repo includes extracted lease data, so this run needs no API key.
 
@@ -23,7 +31,7 @@ python app.py
 
 Open [localhost:8050](http://127.0.0.1:8050). To regenerate the lease data from the source PDFs, see the [Lecture 2 guide](Lecture%202/README.md). That step uses Portkey.
 
-### Use a coding agent
+## Use a coding agent
 
 ```text
 Clone https://github.com/rhussar/AI-Foundations and start the Lecture 2 lease dashboard with the bundled lease_data.json.
